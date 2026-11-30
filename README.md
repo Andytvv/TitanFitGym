@@ -61,7 +61,7 @@ java -cp build/classes Principal.P_Principal
 | admin | admin123 | Administrador |
 | recepcion | recep123 | Recepcionista |
 
-La primera ejecución crea la carpeta `data/` con 8 socios de ejemplo. Para empezar en blanco, borra esa carpeta.
+Al ejecutarlo por primera vez, el sistema carga 8 socios de ejemplo con sus pagos para la demostración. Los datos se guardan en archivos de texto, por lo que se conservan al cerrar y volver a abrir el sistema.
 
 ## Capturas
 
