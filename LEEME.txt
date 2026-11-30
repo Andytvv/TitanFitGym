@@ -1,0 +1,26 @@
+SISTEMA DE GESTIÓN TITAN FIT GYM - Algoritmos y Estructura de Datos (UTP)
+Autor: Andy Ericson Julca Pajuelo
+
+CÓMO ABRIRLO EN NETBEANS
+1. File > Open Project... y selecciona la carpeta TitanFitGym.
+   (Si NetBeans pide "resolver" o regenerar build-impl.xml, acepta.)
+2. Clase principal: Principal.P_Principal  ->  Run (F6).
+
+Si por la versión de NetBeans no abre:
+   File > New Project > Java with Ant > Java Application (nombre TitanFitGym, sin clase main),
+   y copia dentro de su carpeta src las carpetas Modelo, Vista, Principal e Imagenes.
+
+USUARIOS
+   admin / admin123        (Administrador)
+   recepcion / recep123    (Recepcionista)
+
+DATOS
+   La primera vez se crea la carpeta data/ con 8 socios de ejemplo.
+   Para empezar en blanco, borra la carpeta data/.
+
+ESTRUCTURAS DE DATOS USADAS
+   ListaEnlazada<T>  -> socios, pagos, asistencias
+   ArbolSocios (ABB) -> búsqueda por DNI
+   ColaIngreso<T>    -> fila de ingreso en recepción (FIFO)
+   PilaHistorial<T>  -> historial de operaciones (LIFO)
+   QuickSort, Inserción y Búsqueda binaria -> clase Ordenamiento
